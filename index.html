@@ -1,0 +1,189 @@
+<!-- Сайт розроблено студентом Шарко Богдан Андрійович, група ФЕМП 3-13 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeGuard Insurance - Надійний захист для вас</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навігація -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">SafeGuard</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Головна</a></li>
+                    <li><a href="services.html">Послуги</a></li>
+                    <li><a href="calculator.html">Калькулятор</a></li>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero секція -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Ваш надійний захист у будь-якій ситуації</h1>
+                <p class="hero-description">Професійні страхові послуги для вашого спокою. Ми захищаємо те, що важливо для вас.</p>
+                <div class="hero-buttons">
+                    <a href="calculator.html" class="btn btn-primary">Розрахувати поліс</a>
+                    <a href="services.html" class="btn btn-secondary">Наші послуги</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Переваги -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Чому обирають нас</h2>
+                <p>Ми пропонуємо найкращі умови страхування</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card" data-animation="fade-up">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Надійність</h3>
+                    <p>15 років успішної роботи на ринку страхових послуг України</p>
+                </div>
+                <div class="benefit-card" data-animation="fade-up">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Швидкі виплати</h3>
+                    <p>Розглядаємо заяви протягом 24 годин, виплати за 3 робочі дні</p>
+                </div>
+                <div class="benefit-card" data-animation="fade-up">
+                    <div class="benefit-icon">💼</div>
+                    <h3>Гнучкі умови</h3>
+                    <p>Індивідуальний підхід та оптимальні тарифи для кожного клієнта</p>
+                </div>
+                <div class="benefit-card" data-animation="fade-up">
+                    <div class="benefit-icon">🌐</div>
+                    <h3>Онлайн сервіс</h3>
+                    <p>Оформлення полісів та консультації в режимі 24/7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярні послуги -->
+    <section class="popular-services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Популярні види страхування</h2>
+                <p>Оберіть найбільш підходящий варіант для себе</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-animation="fade-left">
+                    <div class="service-image" style="background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);">
+                        <span class="service-icon">🚗</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Автострахування</h3>
+                        <p>ОСЦПВ та КАСКО з вигідними умовами</p>
+                        <a href="services.html" class="service-link">Детальніше →</a>
+                    </div>
+                </div>
+                <div class="service-card" data-animation="fade-left">
+                    <div class="service-image" style="background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);">
+                        <span class="service-icon">🏥</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Медичне страхування</h3>
+                        <p>Комплексний захист вашого здоров'я</p>
+                        <a href="services.html" class="service-link">Детальніше →</a>
+                    </div>
+                </div>
+                <div class="service-card" data-animation="fade-left">
+                    <div class="service-image" style="background: linear-gradient(135deg, #e67e22 0%, #f39c12 100%);">
+                        <span class="service-icon">🏠</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Страхування нерухомості</h3>
+                        <p>Захист вашого дому та майна</p>
+                        <a href="services.html" class="service-link">Детальніше →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50000">0</div>
+                    <div class="stat-label">Задоволених клієнтів</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Років досвіду</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% Виплат вчасно</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">Години підтримки</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Готові захистити своє майбутнє?</h2>
+                <p>Розрахуйте вартість страхового полісу за лічені хвилини</p>
+                <a href="calculator.html" class="btn btn-primary btn-large">Розрахувати поліс</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>SafeGuard Insurance</h3>
+                    <p>Ваш надійний партнер у світі страхування</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навігація</h4>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="services.html">Послуги</a></li>
+                        <li><a href="calculator.html">Калькулятор</a></li>
+                        <li><a href="about.html">Про нас</a></li>
+                        <li><a href="contact.html">Контакти</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакти</h4>
+                    <p>📞 +380 44 123 4567</p>
+                    <p>✉️ info@safeguard.ua</p>
+                    <p>📍 Київ, вул. Хрещатик, 1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 SafeGuard Insurance. Усі права захищені.</p>
+                <p class="author-info">Розроблено: Шарко Богдан Андрійович | Група: ФЕМП 3-13</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

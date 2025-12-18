@@ -1,0 +1,223 @@
+<!-- Сайт розроблено студентом Шарко Богдан Андрійович, група ФЕМП 3-13 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти - SafeGuard Insurance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навігація -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">SafeGuard</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="services.html">Послуги</a></li>
+                    <li><a href="calculator.html">Калькулятор</a></li>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="contact.html" class="active">Контакти</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок сторінки -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Зв'яжіться з нами</h1>
+            <p>Ми завжди раді допомогти вам</p>
+        </div>
+    </section>
+
+    <!-- Контактна інформація -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Наші контакти</h2>
+                    <p>Зв'яжіться з нами будь-яким зручним для вас способом</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Телефон</h4>
+                                <p>+380 44 123 4567</p>
+                                <p>+380 50 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@safeguard.ua</p>
+                                <p>support@safeguard.ua</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Адреса</h4>
+                                <p>Київ, вул. Хрещатик, 1</p>
+                                <p>Офіс 501, 5-й поверх</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-text">
+                                <h4>Графік роботи</h4>
+                                <p>Пн-Пт: 9:00 - 18:00</p>
+                                <p>Сб-Нд: 10:00 - 16:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Ми в соціальних мережах</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">Facebook</a>
+                            <a href="#" class="social-icon">Instagram</a>
+                            <a href="#" class="social-icon">LinkedIn</a>
+                            <a href="#" class="social-icon">Telegram</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2>Напишіть нам</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contactName">Ваше ім'я *</label>
+                            <input type="text" id="contactName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Телефон</label>
+                            <input type="tel" id="contactPhone" class="form-control" placeholder="+380">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Тема звернення *</label>
+                            <select id="contactSubject" class="form-control" required>
+                                <option value="">Оберіть тему</option>
+                                <option value="insurance">Питання про страхування</option>
+                                <option value="claim">Страховий випадок</option>
+                                <option value="policy">Питання про поліс</option>
+                                <option value="consultation">Консультація</option>
+                                <option value="other">Інше</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Повідомлення *</label>
+                            <textarea id="contactMessage" class="form-control" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Відправити повідомлення</button>
+                    </form>
+                    <div id="formSuccess" class="form-message success" style="display: none;">
+                        ✓ Дякуємо! Ваше повідомлення успішно відправлено. Ми зв'яжемося з вами найближчим часом.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карта офісів -->
+            <div class="offices">
+                <h2>Наші офіси</h2>
+                <div class="offices-grid">
+                    <div class="office-card">
+                        <h3>Київ (Головний офіс)</h3>
+                        <p>📍 вул. Хрещатик, 1, офіс 501</p>
+                        <p>📞 +380 44 123 4567</p>
+                        <p>🕒 Пн-Пт: 9:00 - 18:00</p>
+                    </div>
+                    <div class="office-card">
+                        <h3>Львів</h3>
+                        <p>📍 пр. Свободи, 20, офіс 302</p>
+                        <p>📞 +380 32 234 5678</p>
+                        <p>🕒 Пн-Пт: 9:00 - 18:00</p>
+                    </div>
+                    <div class="office-card">
+                        <h3>Одеса</h3>
+                        <p>📍 вул. Дерибасівська, 15, офіс 201</p>
+                        <p>📞 +380 48 345 6789</p>
+                        <p>🕒 Пн-Пт: 9:00 - 18:00</p>
+                    </div>
+                    <div class="office-card">
+                        <h3>Харків</h3>
+                        <p>📍 вул. Сумська, 25, офіс 405</p>
+                        <p>📞 +380 57 456 7890</p>
+                        <p>🕒 Пн-Пт: 9:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ -->
+            <div class="faq-section">
+                <h2>Часті питання</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">Як швидко я отримаю відповідь на своє звернення?</div>
+                        <div class="faq-answer">Ми відповідаємо на всі звернення протягом 24 годин у робочі дні. У термінових випадках зв'яжіться з нами за телефоном.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Чи можу я оформити поліс онлайн?</div>
+                        <div class="faq-answer">Так, ви можете розрахувати вартість полісу в нашому калькуляторі, а потім зв'язатися з нами для завершення оформлення.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Як повідомити про страховий випадок?</div>
+                        <div class="faq-answer">Зв'яжіться з нами за телефоном гарячої лінії +380 44 123 4567 або надішліть повідомлення через форму зворотного зв'язку.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Чи є можливість отримати консультацію у вихідні?</div>
+                        <div class="faq-answer">Так, наші офіси працюють у суботу та неділю з 10:00 до 16:00. Також доступна онлайн-консультація через сайт.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>SafeGuard Insurance</h3>
+                    <p>Ваш надійний партнер у світі страхування</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навігація</h4>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="services.html">Послуги</a></li>
+                        <li><a href="calculator.html">Калькулятор</a></li>
+                        <li><a href="about.html">Про нас</a></li>
+                        <li><a href="contact.html">Контакти</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакти</h4>
+                    <p>📞 +380 44 123 4567</p>
+                    <p>✉️ info@safeguard.ua</p>
+                    <p>📍 Київ, вул. Хрещатик, 1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 SafeGuard Insurance. Усі права захищені.</p>
+                <p class="author-info">Розроблено: Шарко Богдан Андрійович | Група: ФЕМП 3-13</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

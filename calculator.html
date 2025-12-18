@@ -1,0 +1,208 @@
+<!-- Сайт розроблено студентом Шарко Богдан Андрійович, група ФЕМП 3-13 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор полісу - SafeGuard Insurance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навігація -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">SafeGuard</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="services.html">Послуги</a></li>
+                    <li><a href="calculator.html" class="active">Калькулятор</a></li>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок сторінки -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Калькулятор страхового полісу</h1>
+            <p>Розрахуйте орієнтовну вартість страхування за декілька кроків</p>
+        </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="calculator-section">
+        <div class="container">
+            <div class="calculator-wrapper">
+                <div class="calculator-form">
+                    <h2>Параметри страхування</h2>
+                    
+                    <div class="form-group">
+                        <label for="insuranceType">Тип страхування</label>
+                        <select id="insuranceType" class="form-control">
+                            <option value="">Оберіть тип страхування</option>
+                            <option value="auto">Автострахування (КАСКО)</option>
+                            <option value="health">Медичне страхування</option>
+                            <option value="property">Страхування нерухомості</option>
+                            <option value="travel">Туристичне страхування</option>
+                            <option value="life">Страхування життя</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="insuranceAmount">Страхова сума (грн)</label>
+                        <input type="number" id="insuranceAmount" class="form-control" placeholder="Введіть суму" min="10000" step="1000">
+                        <div class="range-display">
+                            <span class="range-label">Рекомендовано:</span>
+                            <span id="recommendedRange" class="range-value">-</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="insurancePeriod">Термін страхування</label>
+                        <select id="insurancePeriod" class="form-control">
+                            <option value="">Оберіть термін</option>
+                            <option value="3">3 місяці</option>
+                            <option value="6">6 місяців</option>
+                            <option value="12">1 рік</option>
+                            <option value="24">2 роки</option>
+                            <option value="36">3 роки</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="additionalOptions" style="display: none;">
+                        <label>Додаткові опції</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="option1" class="checkbox-input">
+                                <span id="option1Text">Додаткова опція 1</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="option2" class="checkbox-input">
+                                <span id="option2Text">Додаткова опція 2</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="option3" class="checkbox-input">
+                                <span id="option3Text">Додаткова опція 3</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button id="calculateBtn" class="btn btn-primary btn-large">Розрахувати вартість</button>
+                </div>
+
+                <div class="calculator-result" id="calculatorResult">
+                    <div class="result-header">
+                        <h3>Результат розрахунку</h3>
+                    </div>
+                    <div class="result-body">
+                        <div class="result-empty" id="resultEmpty">
+                            <div class="empty-icon">📊</div>
+                            <p>Заповніть форму, щоб побачити результат розрахунку</p>
+                        </div>
+                        <div class="result-content" id="resultContent" style="display: none;">
+                            <div class="result-item">
+                                <span class="result-label">Тип страхування:</span>
+                                <span class="result-value" id="resultType">-</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Страхова сума:</span>
+                                <span class="result-value" id="resultAmount">-</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Термін:</span>
+                                <span class="result-value" id="resultPeriod">-</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Базова ставка:</span>
+                                <span class="result-value" id="resultBaseRate">-</span>
+                            </div>
+                            <div class="result-item" id="optionsResult" style="display: none;">
+                                <span class="result-label">Додаткові опції:</span>
+                                <span class="result-value" id="resultOptions">-</span>
+                            </div>
+                            <div class="result-divider"></div>
+                            <div class="result-total">
+                                <span class="result-total-label">Загальна вартість:</span>
+                                <span class="result-total-value" id="resultTotal">0 грн</span>
+                            </div>
+                            <div class="result-breakdown">
+                                <div class="breakdown-item">
+                                    <span>На місяць:</span>
+                                    <span id="resultMonthly">0 грн</span>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span>На день:</span>
+                                    <span id="resultDaily">0 грн</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-secondary" id="resetBtn">Новий розрахунок</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Інформаційні картки -->
+            <div class="info-cards">
+                <div class="info-card">
+                    <div class="info-icon">💡</div>
+                    <h4>Як розраховується вартість?</h4>
+                    <p>Вартість полісу залежить від типу страхування, страхової суми, терміну дії та обраних додаткових опцій. Базова ставка множиться на коефіцієнти за кожен параметр.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⏱️</div>
+                    <h4>Швидке оформлення</h4>
+                    <p>Після розрахунку ви можете зв'язатися з нами для оформлення полісу. Процес займає не більше 30 хвилин, і ви отримаєте поліс на email.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🎯</div>
+                    <h4>Індивідуальний підхід</h4>
+                    <p>Калькулятор показує орієнтовну вартість. Для точного розрахунку зв'яжіться з нашими спеціалістами - ми підберемо оптимальні умови саме для вас.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>SafeGuard Insurance</h3>
+                    <p>Ваш надійний партнер у світі страхування</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навігація</h4>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="services.html">Послуги</a></li>
+                        <li><a href="calculator.html">Калькулятор</a></li>
+                        <li><a href="about.html">Про нас</a></li>
+                        <li><a href="contact.html">Контакти</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакти</h4>
+                    <p>📞 +380 44 123 4567</p>
+                    <p>✉️ info@safeguard.ua</p>
+                    <p>📍 Київ, вул. Хрещатик, 1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 SafeGuard Insurance. Усі права захищені.</p>
+                <p class="author-info">Розроблено: Шарко Богдан Андрійович | Група: ФЕМП 3-13</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="calculator.js"></script>
+</body>
+</html>
